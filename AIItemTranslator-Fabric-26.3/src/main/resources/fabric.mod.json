@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "ai_item_translator",
+  "version": "${version}",
+  "name": "AI Item Translator",
+  "description": "Traduz nomes e descrições não localizados de itens e blocos de mods usando IA.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "br.com.aiitemtranslator.AIItemTranslatorClient"
+    ]
+  },
+  "mixins": [
+    "ai_item_translator.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
