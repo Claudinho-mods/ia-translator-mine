@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "aitranslator",
+  "version": "${version}",
+  "name": "AI Item Translator",
+  "description": "Traduz automaticamente textos de mods sem tradução oficial usando OpenAI, Anthropic ou Ollama.",
+  "authors": [
+    "AI Item Translator contributors"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.aitranslator.AiTranslatorMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
