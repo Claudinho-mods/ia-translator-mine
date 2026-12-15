@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aitranslator",
+  "version": "${version}",
+  "name": "AI Item Translator",
+  "description": "Traduz com IA os textos (itens, blocos, entidades...) de mods que não possuem tradução oficial no seu idioma.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.aitranslator.AiTranslatorMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
